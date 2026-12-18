@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SubBurn Studio</string>
+    <string name="app_tagline">অফলাইন সাবটাইটেল ও ওয়াটারমার্ক এডিটর</string>
+    <string name="nav_home">স্টুডিও</string>
+    <string name="nav_editor">ওয়ার্কস্পেস</string>
+    <string name="nav_subtitles">সাবটাইটেল</string>
+    <string name="nav_overlays">ওভারলে</string>
+    <string name="nav_export">এক্সপোর্ট</string>
+    <string name="nav_settings">সেটিংস</string>
+    <string name="action_back">ফিরে যান</string>
+    <string name="home_new_project">নতুন প্রজেক্ট</string>
+    <string name="home_import_video">ভিডিও আমদানি করুন</string>
+    <string name="home_open_project">প্রজেক্ট খুলুন</string>
+    <string name="home_recent_projects">সাম্প্রতিক প্রজেক্ট</string>
+    <string name="home_subtitle_presets">সাবটাইটেল প্রিসেট</string>
+    <string name="home_watermark_assets">ওয়াটারমার্ক লাইব্রেরি</string>
+    <string name="home_export_history">এক্সপোর্ট ইতিহাস</string>
+    <string name="action_cancel">বাতিল</string>
+    <string name="action_save">সংরক্ষণ</string>
+    <string name="action_saved">সংরক্ষিত</string>
+    <string name="action_saving">সংরক্ষণ হচ্ছে…</string>
+    <string name="action_delete">মুছুন</string>
+    <string name="action_share">শেয়ার</string>
+    <string name="action_open">খুলুন</string>
+    <string name="action_undo">পূর্বাবস্থা</string>
+    <string name="action_redo">পুনরায় করুন</string>
+    <string name="settings_language">ইন্টারফেসের ভাষা</string>
+    <string name="settings_appearance">থিম ও চেহারা</string>
+    <string name="settings_fonts">ফন্ট ব্যবস্থাপনা</string>
+    <string name="settings_storage">স্টোরেজ ও ক্যাশ</string>
+    <string name="export_start_button">বার্ন-ইন এক্সপোর্ট শুরু করুন</string>
+    <string name="export_quick_button">কুইক এক্সপোর্ট (অরিজিনাল-সদৃশ)</string>
+</resources>

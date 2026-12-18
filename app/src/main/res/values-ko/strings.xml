@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SubBurn Studio</string>
+    <string name="app_tagline">오프라인 자막 및 워터마크 편집기</string>
+    <string name="nav_home">스튜디오</string>
+    <string name="nav_editor">작업 공간</string>
+    <string name="nav_subtitles">자막</string>
+    <string name="nav_overlays">오버레이</string>
+    <string name="nav_export">내보내기</string>
+    <string name="nav_settings">설정</string>
+    <string name="action_back">뒤로</string>
+    <string name="home_new_project">새 프로젝트</string>
+    <string name="home_import_video">비디오 가져오기</string>
+    <string name="home_open_project">프로젝트 열기</string>
+    <string name="home_recent_projects">최근 프로젝트</string>
+    <string name="home_subtitle_presets">자막 프리셋</string>
+    <string name="home_watermark_assets">워터마크 라이브러리</string>
+    <string name="home_export_history">내보내기 기록</string>
+    <string name="action_cancel">취소</string>
+    <string name="action_save">저장</string>
+    <string name="action_saved">저장됨</string>
+    <string name="action_saving">저장 중…</string>
+    <string name="action_delete">삭제</string>
+    <string name="action_share">공유</string>
+    <string name="action_open">열기</string>
+    <string name="action_undo">실행 취소</string>
+    <string name="action_redo">다시 실행</string>
+    <string name="settings_language">인터페이스 언어</string>
+    <string name="settings_appearance">테마</string>
+    <string name="settings_fonts">글꼴 관리</string>
+    <string name="settings_storage">저장소 및 캐시</string>
+    <string name="export_start_button">번인 내보내기 시작</string>
+    <string name="export_quick_button">빠른 내보내기 (원본 수준)</string>
+</resources>

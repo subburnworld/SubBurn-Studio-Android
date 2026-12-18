@@ -1,0 +1,6 @@
+{
+  "name": "SubBurn Studio",
+  "description": "Offline Android video subtitle and watermark editor with multi-track timeline, real-time preview, and hardware-accelerated MP4 burn-in export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

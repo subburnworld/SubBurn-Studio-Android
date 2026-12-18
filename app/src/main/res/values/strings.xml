@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SubBurn Studio</string>
+    <string name="app_tagline">Offline Subtitle &amp; Watermark Editor</string>
+
+    <!-- Navigation & Screens -->
+    <string name="nav_home">Studio</string>
+    <string name="nav_editor">Workspace</string>
+    <string name="nav_subtitles">Subtitles</string>
+    <string name="nav_overlays">Overlays</string>
+    <string name="nav_export">Export</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_back">Back</string>
+
+    <!-- Home Dashboard -->
+    <string name="home_new_project">New Project</string>
+    <string name="home_import_video">Import Video</string>
+    <string name="home_open_project">Open Project</string>
+    <string name="home_recent_projects">Recent Projects</string>
+    <string name="home_subtitle_presets">Subtitle Presets</string>
+    <string name="home_watermark_assets">Watermark Library</string>
+    <string name="home_export_history">Export History</string>
+    <string name="home_empty_projects_title">No projects yet</string>
+    <string name="home_empty_projects_desc">Import a video from your device to begin editing subtitles, timelines, and watermarks offline.</string>
+    <string name="home_projects_count">%1$d projects</string>
+    <string name="home_presets_count">%1$d presets</string>
+    <string name="home_watermarks_count">%1$d assets</string>
+    <string name="home_exports_count">%1$d exports</string>
+    <string name="project_relink_needed">Source missing or permission lost</string>
+    <string name="project_relink_action">Relink Video</string>
+    <string name="project_duplicate">Duplicate</string>
+    <string name="project_rename">Rename</string>
+    <string name="project_delete">Delete</string>
+    <string name="project_last_edited">Edited %1$s</string>
+    <string name="project_delete_confirm_title">Delete project?</string>
+    <string name="project_delete_confirm_body">This removes the local project file. Your original video file will remain untouched.</string>
+
+    <!-- Common Actions -->
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_saved">Saved</string>
+    <string name="action_saving">Saving…</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_close">Close</string>
+    <string name="action_add">Add</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_duplicate">Duplicate</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_share">Share</string>
+    <string name="action_open">Open</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+    <string name="action_select_all">Select All</string>
+    <string name="action_clear_selection">Clear</string>
+    <string name="action_import">Import</string>
+
+    <!-- Editor Workspace -->
+    <string name="editor_play">Play</string>
+    <string name="editor_pause">Pause</string>
+    <string name="editor_mute">Mute</string>
+    <string name="editor_unmute">Unmute</string>
+    <string name="editor_speed">Speed</string>
+    <string name="editor_safe_guides">Safe Area</string>
+    <string name="editor_add_subtitle">Add Subtitle</string>
+    <string name="editor_add_text_overlay">Add Text</string>
+    <string name="editor_add_image_overlay">Add Logo</string>
+    <string name="editor_sync_shift">Sync Shift</string>
+    <string name="editor_zoom_in">Zoom In</string>
+    <string name="editor_zoom_out">Zoom Out</string>
+    <string name="editor_snap_toggle">Snap</string>
+    <string name="editor_track_video">Video</string>
+    <string name="editor_track_audio">Audio</string>
+    <string name="editor_track_subtitles">Subtitles</string>
+    <string name="editor_track_text">Text</string>
+    <string name="editor_track_image">Logos</string>
+    <string name="editor_lock_track">Lock track</string>
+    <string name="editor_hide_track">Hide track</string>
+    <string name="editor_no_selection">Select a subtitle or overlay on the timeline, or add a new item at the playhead.</string>
+    <string name="editor_split_subtitle">Split</string>
+    <string name="editor_merge_next">Merge Next</string>
+    <string name="editor_global_style">Global Default</string>
+    <string name="editor_entry_override">Entry Override</string>
+    <string name="editor_copy_style">Copy Style</string>
+    <string name="editor_paste_style">Paste Style</string>
+    <string name="editor_reset_style">Reset to Global</string>
+    <string name="editor_save_preset">Save Preset</string>
+
+    <!-- Subtitle Manager & Styling -->
+    <string name="subtitles_import_file">Import Subtitle File</string>
+    <string name="subtitles_export_srt">Export SRT</string>
+    <string name="subtitles_search_hint">Search subtitle text…</string>
+    <string name="subtitles_replace_hint">Replace with…</string>
+    <string name="subtitles_replace_all">Replace All</string>
+    <string name="subtitles_bulk_shift">Bulk Shift</string>
+    <string name="subtitles_validation_ok">All %1$d subtitle entries valid</string>
+    <string name="subtitles_validation_issues">%1$d timing or text issues found</string>
+    <string name="subtitles_import_preview_title">Subtitle Import Preview</string>
+    <string name="subtitles_txt_timing_notice">Plain TXT files do not contain timestamps. Assign manual timing or apply approximate even distribution across a chosen duration (not speech recognition).</string>
+    <string name="subtitles_txt_total_duration_sec">Distribution duration (seconds)</string>
+    <string name="subtitles_csv_mapping_title">CSV Column Mapping</string>
+    <string name="subtitles_start_time">Start</string>
+    <string name="subtitles_end_time">End</string>
+    <string name="subtitles_duration">Duration</string>
+    <string name="subtitles_text_label">Subtitle Text</string>
+    <string name="style_font">Font</string>
+    <string name="style_size">Size</string>
+    <string name="style_bold">Bold</string>
+    <string name="style_italic">Italic</string>
+    <string name="style_text_color">Text Color</string>
+    <string name="style_outline">Outline</string>
+    <string name="style_shadow">Shadow</string>
+    <string name="style_background">Background</string>
+    <string name="style_opacity">Opacity</string>
+    <string name="style_alignment">Alignment</string>
+    <string name="style_position_x">Horizontal Pos</string>
+    <string name="style_position_y">Vertical Pos</string>
+    <string name="style_line_spacing">Line Spacing</string>
+    <string name="style_char_spacing">Letter Spacing</string>
+    <string name="style_animation">Animation</string>
+    <string name="style_anim_duration">Anim Duration</string>
+    <string name="style_anim_delay">Anim Delay</string>
+    <string name="style_anim_intensity">Intensity</string>
+
+    <!-- Overlays -->
+    <string name="overlays_text_tab">Text Overlays</string>
+    <string name="overlays_image_tab">Image / Logo</string>
+    <string name="overlays_library_tab">Saved Library</string>
+    <string name="overlays_full_video">Entire Video</string>
+    <string name="overlays_custom_range">Custom Range</string>
+    <string name="overlays_save_to_library">Save to Library</string>
+    <string name="overlays_rotation">Rotation</string>
+    <string name="overlays_scale">Size</string>
+
+    <!-- Export Center -->
+    <string name="export_mode_original">Original-like Export</string>
+    <string name="export_mode_original_desc">Matches source resolution, frame rate, and comparable bitrate to avoid bloated files.</string>
+    <string name="export_mode_compact">Size-conscious Export</string>
+    <string name="export_mode_compact_desc">Reduces file size while preserving clean readability.</string>
+    <string name="export_mode_advanced">Advanced Export</string>
+    <string name="export_mode_advanced_desc">Manual control over resolution, codec, FPS, bitrate, and audio.</string>
+    <string name="export_estimated_size">Estimated output size: %1$s (estimate)</string>
+    <string name="export_size_warning">Warning: Selected settings are estimated to produce a substantially larger file than the source (%1$s vs %2$s).</string>
+    <string name="export_start_button">Start Burn-in Export</string>
+    <string name="export_quick_button">Quick Export (Original-like)</string>
+    <string name="export_cancel_button">Cancel Export</string>
+    <string name="export_resolution">Resolution</string>
+    <string name="export_codec">Video Codec</string>
+    <string name="export_fps">Frame Rate</string>
+    <string name="export_quality">Quality</string>
+    <string name="export_bitrate_kbps">Target Video Bitrate (kbps)</string>
+    <string name="export_include_audio">Include Audio</string>
+    <string name="export_filename">Output Filename</string>
+    <string name="export_status_running">Exporting %1$d%%</string>
+    <string name="export_status_completed">Exported to Movies/SubBurn Studio</string>
+    <string name="export_status_cancelled">Export cancelled</string>
+    <string name="export_status_failed">Export failed</string>
+    <string name="export_notif_channel">Video Export</string>
+    <string name="export_notif_title">SubBurn Studio Export</string>
+
+    <!-- Settings & Fonts -->
+    <string name="settings_language">Interface Language</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_dark">Dark Studio</string>
+    <string name="settings_theme_light">Light Studio</string>
+    <string name="settings_theme_system">System Default</string>
+    <string name="settings_fonts">Font Management</string>
+    <string name="settings_import_font">Import TTF / OTF Font</string>
+    <string name="settings_storage">Storage &amp; Cache</string>
+    <string name="settings_clear_cache">Clear Temp Cache</string>
+    <string name="settings_default_subtitles">Default Subtitle Style</string>
+    <string name="settings_default_export">Default Export Mode</string>
+
+    <!-- Errors & Compatibility -->
+    <string name="error_video_unsupported">This video format or codec is not supported by your device hardware/software decoders.</string>
+    <string name="error_video_missing">The original video file could not be accessed. Please relink it to continue.</string>
+    <string name="error_insufficient_storage">Insufficient free storage for export. Free up space and try again.</string>
+    <string name="error_font_import">Could not import font. Please select a valid TTF or OTF font file.</string>
+    <string name="error_subtitle_parse">Could not parse subtitle entries from the selected file.</string>
+</resources>

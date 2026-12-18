@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SubBurn Studio</string>
+    <string name="app_tagline">オフライン字幕・透かし動画エディター</string>
+    <string name="nav_home">スタジオ</string>
+    <string name="nav_editor">ワークスペース</string>
+    <string name="nav_subtitles">字幕</string>
+    <string name="nav_overlays">オーバーレイ</string>
+    <string name="nav_export">書き出し</string>
+    <string name="nav_settings">設定</string>
+    <string name="action_back">戻る</string>
+    <string name="home_new_project">新規プロジェクト</string>
+    <string name="home_import_video">動画を読み込む</string>
+    <string name="home_open_project">プロジェクトを開く</string>
+    <string name="home_recent_projects">最近のプロジェクト</string>
+    <string name="home_subtitle_presets">字幕プリセット</string>
+    <string name="home_watermark_assets">透かしライブラリ</string>
+    <string name="home_export_history">書き出し履歴</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="action_save">保存</string>
+    <string name="action_saved">保存済み</string>
+    <string name="action_saving">保存中…</string>
+    <string name="action_delete">削除</string>
+    <string name="action_share">共有</string>
+    <string name="action_open">開く</string>
+    <string name="action_undo">元に戻す</string>
+    <string name="action_redo">やり直す</string>
+    <string name="settings_language">表示言語</string>
+    <string name="settings_appearance">外観</string>
+    <string name="settings_fonts">フォント管理</string>
+    <string name="settings_storage">ストレージとキャッシュ</string>
+    <string name="export_start_button">焼き込み書き出しを開始</string>
+    <string name="export_quick_button">クイック書き出し（オリジナル相当）</string>
+</resources>
